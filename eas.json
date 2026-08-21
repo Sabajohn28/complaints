@@ -1,0 +1,24 @@
+{
+  "cli": {
+    "version": ">= 5.0.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "apk": {
+      "android": {
+        "buildType": "apk"
+      },
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api-production-6b51.up.railway.app/api",
+        "EXPO_PUBLIC_ASSETS_URL": "https://api-production-6b51.up.railway.app/assets"
+      }
+    }
+  }
+}

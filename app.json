@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "complaints.must.ac.tz",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +21,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "40f76031-fa5f-4633-959f-2ac169083327"
+      }
+    },
+    "owner": "sabajohn28"
   }
 }
